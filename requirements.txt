@@ -1,0 +1,9 @@
+# Dependencies for Deshi-Food-Classification-CNN.ipynb
+# Install with: pip install -r requirements.txt
+tensorflow
+tensorflow-hub
+numpy
+pandas
+scikit-learn
+matplotlib
+jupyter
